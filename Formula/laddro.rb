@@ -1,5 +1,5 @@
 class Laddro < Formula
-  desc "CLI for the Laddro Career API — tailor resumes, generate cover letters, export PDFs"
+  desc "CLI for the Laddro Career API"
   homepage "https://laddro.com"
   version "0.1.0"
   license "MIT"

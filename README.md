@@ -19,6 +19,6 @@ laddro cover-letter generate "Product Manager" --job-url https://example.com/pm
 
 ## Links
 
-- [Laddro](https://laddro.com) — AI-powered career tools
+- [laddro.com](https://laddro.com)
 - [API Reference](https://api.laddro.com/reference)
 - [CLI Documentation](https://github.com/laddro-app/laddro-career-cli)
